@@ -4,6 +4,7 @@
 ![Python](https://img.shields.io/badge/python-3.x-blue.svg)
 ![PHP](https://img.shields.io/badge/php-8.x-purple.svg)
 ![Arduino](https://img.shields.io/badge/arduino-uno-teal.svg)
+[![Case Study](https://img.shields.io/badge/Case_Study-Portfolio-3B5BDB.svg)](https://euchawin.vercel.app/projects/iattend)
 
 **iAttend** is a complete hardware-software hybrid attendance system designed for educational institutions. It uses an Arduino-powered RFID reader, a Python desktop client for processing scans in real-time, an SQLite database for lightweight local storage, and a modern PHP web dashboard for students to view their records.
 
